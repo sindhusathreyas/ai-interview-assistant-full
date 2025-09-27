@@ -1,0 +1,8 @@
+body { font-family: system-ui, Arial, sans-serif; margin: 0; padding: 0; }
+.nav { background:#0b5fff; color:#fff; padding:10px; }
+.nav a { color: #fff; margin-right: 8px; text-decoration:none; }
+.container { padding:20px; }
+.card { border:1px solid #e6e6e6; padding:16px; border-radius:8px; margin-bottom:12px; }
+.button { background:#0b5fff; color:#fff; padding:8px 12px; border:none; border-radius:6px; cursor:pointer; }
+.button:disabled { opacity:0.6; cursor:not-allowed; }
+textarea { width:100%; min-height:120px; padding:8px; border-radius:6px; border:1px solid #ccc; }

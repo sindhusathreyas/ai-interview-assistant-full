@@ -1,0 +1,7 @@
+{
+  "testEnvironment": "jsdom",
+  "transform": {
+    "^.+\\.tsx?$": "esbuild-jest"
+  },
+  "moduleFileExtensions": ["ts","tsx","js","jsx","json","node"]
+}
